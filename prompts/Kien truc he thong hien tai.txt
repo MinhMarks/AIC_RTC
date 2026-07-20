@@ -1,0 +1,22 @@
+Offline : 
+
+F0: Trích keyframe 
+F1: Global/ Local Embedding keyframe + Meta data ( có những video nó ghi sẵn nội dung ở title )
+F2: Embedding Speech 
+F3: Embedding OCR 
+F4: Detection object + color dành cho các truy vấn khó. open vocab như nào 
+F5: Sequential video embedding dành cho các truy vấn miêu tả có hướng vật thể 
+F6: Emotional detection 
+A0: Cách để phối hợp các F1-6 lại với nhau 
+Phối hợp với EDAer xem có các kịch bản nào. 
+F6: Truy vấn bằng sketch ( dựa vào EDA thử côi có cần hay không) 
+
+Online/ Inference: 
+S0: Đưa qua LLM để quyết định có cần chạy ngầm Các option trong 5 options ở dưới. Đồng thời làm chuẩn lại lại cái truy vấn khi đưa vào các Option 1-5.   
+S1: Tìm Embedded keyframe(F1) giống với truy vấn, plot ra giao diện( các ảnh từ cùng video cùng hàng)   
+Option 1 : Trả lời xem có cần các giải pháp sequential để giải truy vấn xem ? Nếu có chạy ngầm khi nào xong thì hỏi user có cần chuyển sang các kết quả của sequential truy vấn không. 
+Option 2 :  Trả lời xem có cần các giải pháp F2 để giải truy vấn không ? Nếu có chạy ngầm khi nào xong thì hỏi user có cần chuyển sang các kết quả của F2 truy vấn không. 
+Option 3 :  Trả lời xem có cần các giải pháp F3 để giải truy vấn không ? Nếu có chạy ngầm khi nào xong thì hỏi user có cần chuyển sang các kết quả của F3 truy vấn không. 
+Option 4,5 tương tự. 
+
+S2: User like hoặc dislike rồi enhance cho cái đống kết quả trả ra hiện tại. 

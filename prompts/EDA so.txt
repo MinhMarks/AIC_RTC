@@ -1,0 +1,3 @@
+cross key frame để bỏ các key frame của cục bổ cái video đó nhưng lại  là quá phổ biến với các video cùng loại , ví dụ L21_V001-010
+Các đoạn video thời sự có đoạn đầu giới thiệu sơ về nội dung của các bản tin, thì model có nhằm lẫn đoạn này không, hay nếu nhằm lẫn thì cũng là tín năng do mình có thể dò ra đoạn đó. 
+Cách lấy key frame phải lấy được đoạn giới thiệu nhanh ở đầu không ??? 

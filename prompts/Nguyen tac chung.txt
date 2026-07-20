@@ -1,0 +1,13 @@
+Nguyên tắc 	Nội dung	Mẫu 
+Kiểm soát Hiệu năng & Giám sát Hệ thống 	Mọi thành viên khi viết hàm xử lý nặng (Offline Pipeline) hoặc API (Online Backend) bắt buộc phải tích hợp Logger để đo đạc tài nguyên.
+Đồng thời phải có các metric đo độ chính xác trong task của mình	used_RAM: Dung lượng RAM hàm đó chiếm dụng (đơn vị MB).
+duration: Thời gian xử lý thô của thuật toán (đơn vị giây).
+latency: Tổng độ trễ từ lúc nhận request đến lúc trả kết quả (đơn vị giây).
+used_vRAM (Đơn vị: MB): Lượng bộ nhớ đồ họa mà hàm hoặc mô hình vừa chiếm dụng thêm. 
+gpu_utilization (Đơn vị: %): Mức độ hoạt động của GPU.
+processing_speed / throughput (Đơn vị: FPS hoặc x-speed): * Với bước trích frame: Tốc độ cắt được bao nhiêu khung hình/giây.
+db_scan_size (Đơn vị: Số lượng bản ghi): Số lượng vector mà database phải quét qua.
+Xử lí dữ liệu ảnh lớn 		
+Quy chuẩn Lập trình Bất đồng bộ		
+Sài Git		
+Thống nhất tên các miền, feature		

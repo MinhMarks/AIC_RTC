@@ -1,0 +1,41 @@
+STT	Paper	Phương pháp trích đặc trưng ảnh - offline	Chú thích thêm
+1	_SOICT_2024__A_Hybrid_Video_Retrieval_System_Using_CLIP_and_BEiT_3_for_Enhanced_Object_and_Contextual_Understanding	
+Dùng CLIP để global extract rồi đùng BEit để detail extract, kiểu CLIP thì ko đếm được số lượng rồi vị trí nên BeIt sẽ khắc phục 	Ngoài cũng có ORC, ASR, và Color object detection . Novelty là 1) chê cái frame-based retrievial giải quyết cái truy vấn cần nhiều hơn 1 frame dỏm, 2) truy vấn với nhiều loại filter khác nhau, 3) Rich cái câu query bằng LLM và tạo agent để nó sử dụng 6 cái tool tương ứng, 4) Truy vấn bằng cả sketch, 5) Làm trang truy vấn có thể kết nối với nhau giữa các thành viên. 
+2	SOMHunter for Lifelog Search		
+Self-Organizing Maps : mấy cái nội dung gần nhau thì xếp gần để dễ cho người truy vấn. 
+Relevance Feedback Loop : Ảnh 1 có hữu ích thì ảnh 2 có hữu ích không
+3	10 Years of Video Browser Showdown		
+HUman in loop is really important
+4	The state of the art in lifeog 		/ 
+5   MemoriEase 3.0: A RAG-Enhanced Conversational Lifelog Retrieval System at LSC’25 
+Paper này làm query dạng qa ngon hơn 
+Không có câu hỏi dạng ad-hoc
+Knowledge-based inference 
+6	SnapSeek 3.0: Interactive Lifelog Search System with Enhanced Scene Understanding		
+a standard ranked list by similarity, a grouped by-day ranked view, 
+the web UI also integrates Fuse.js1 for client-side filtering to reduce backend workload and improve performance
+Keyword-based Search: Uses structured fields (datetime, location, OCR, ADL), indexed as sparse vectors in Milvus, to enable fast, metadata-driven retrieval with support for exact and fuzzy matching.
+Human Feedback 
+ Scene Graphs for Enhanced Lifelog Retrieval hiểu quan hệ giữa các đối tượng thông qua graph 
+→ tận dụng rất nhiều feature engiennering 
+7 T-EAGLE: Capturing Temporal Narratives via Sequence Captioning and Text Matching			
+8 The State-of-the-Art in Lifelog Retrieval: A Review of Progress at the ACM Lifelog Search Challenge Workshop 2022-2024 
+
+quản lý sự biến động của người dùng (User Variability)
+Nhiệm vụ KIS (Known-Item Search): Tìm 1 ảnh duy nhất, prompt mở rộng chi tiết sau mỗi 30 giây (tối đa 300 giây). 
+$$score_{KIS} = \max\left(0, 100 - 50 \cdot \frac{t}{T} - 10 \cdot w\right)$$Tôi  LifeGraph 3 giới thiệu Đồ thị tri thức đa phương thức (Multimodal Knowledge Graph) để phân cụm phân cấp dữ liệu  Hệ thống FIRST bắt đầu tích hợp Generative AI để tự động mở rộng câu truy vấn (Generative Query Expansion). N
+Conversational feedback andqueryrefinement:Systems like Exquisitor [42] implemented stateful, multi-turn conversational search, refining retrieval based on itera tive user input.
+ Các đội MemoriEase, Voxento-Pro, và Memento 4.0 đưa LLM (GPT-3.5 Turbo, Mistral7B) vào làm cốt lõi để xử lý hội thoại đa lượt và triển khai cơ chế RAG để tóm tắt dữ liệu sự kiện.  Giải quyết case ; có một khung hình nhiệm vụ mang mã số KIS04 khiến 100% tất cả các đội thi đều ăn điểm 0. Prompt của BTC đưa ra là: "Nó giống như một cuộc họp diễn ra trên tàu vũ trụ Starship Enterprise...".   Đa lượt để giải quyết các truy vấn kiểu truy vấn nhỏ giọt - có cần không  ? 
+ CollaXRSearch cho phép nhiều người cùng vào tìm kiếm chung trong không gian VR. ( Nhắc tới STT: 1 )  Phối hợp nhiều người tìm kiếm như thế nào : mỗi người 1 option 1-6 chẳng hạn 
+ dùng Late Fusion (Hợp nhất muộn) nhiều mô hình nhúng khác nhau giống như VISIONE (kết hợp OpenCLIP ViT-L/14, CLIP2Video để bắt hành động, và ALADIN) , hoặc phối hợp OpenCLIP + BLIP-2 + BEiT-3 giống như SnapSeek. ( gợi ý dùng thanh trượt ở frontend để người user tùy chỉnh và tùy vào kịch bản phù hợp truy vấn đó tổng quan hay chi tiết). 
+ How  retrieval architectures, interface design choices, and interaction strategies directly influence task performance 
+ Có thể sử dụng trí nhớ của 5 thành viên như nào trong cuộc thi
+Sử dụng các meta data 
+Chắc dạng truy vấn khó nhất là qa. 
+Phát triển hệ thống boolean search thử 
+Furthermore, UI and UX improvements played a major role in LSC’24, with LifeLens 2.0 [88], VitaChronicle [58], and Retrospect [74] focusing on user-centric design and streamlined interfaces. These systems aimed to enhance user engagement and search efficiency through intuitive navigation and interactive features.
+Conversational feedback andqueryrefinement:Systems like Exquisitor [42] implemented stateful, multi-turn conversational search, refining retrieval based on itera tive user input.
+Knowledge-based inference (Suy luận dựa trên tri thức): Hệ thống có khả năng kết nối các dữ kiện lại với nhau để trả lời các câu hỏi phức tạp (Question Answering) thay vì chỉ tìm ảnh đơn thuần.
+Emotion-based indexing (Lập chỉ mục bằng cảm xúc): Hệ thống phân tích biểu cảm khuôn mặt hoặc bối cảnh sinh trắc học để gắn thẻ cảm xúc (vui, buồn, căng thẳng) cho các đoạn dữ liệu.
+Tôi nghĩ nên ưu tiên phát triển theo kiểu event-based retrieval 
+ÔPtional : Nếu có thời gian đọc cái eye tracking thử 

@@ -1,0 +1,57 @@
+Tên hội thi: Hội thi Thử thách Trí tuệ Nhân tạo (AI Challenge) Thành phố Hồ Chí Minh năm 2026.
+
+Đơn vị chủ trì: Sở Khoa học và Công nghệ (Sở KHCN).
+
+Đơn vị phối hợp: Đại học Quốc gia Thành phố Hồ Chí Minh (ĐHQG-HCM), Sở Giáo dục và Đào tạo (Sở GDĐT), Thành Đoàn Thành phố, Hội Tin học thành phố (HCA).
+
+Mục tiêu hội thi:
+
+Nhằm thúc đẩy và phát triển học tập tin học, trong đó chú trọng học tập về trí tuệ nhân tạo, ứng dụng vào chương trình xây dựng thành phố Hồ Chí Minh trở thành đô thị thông minh, khuyến khích các cá nhân, nhóm nghiên cứu trong nước và quốc tế đề xuất và cải tiến các giải pháp tiên tiến ứng dụng Trí tuệ Nhân tạo nhằm giải quyết các bài toán quan trọng phục vụ cuộc sống.
+Tuyên truyền rộng rãi, lan tỏa sự sáng tạo của giải pháp khoa học - công nghệ mới ứng dụng Trí tuệ Nhân tạo.
+Thu hút sự quan tâm của các cá nhân, các nhóm nghiên cứu trong và ngoài nước về việc giải quyết các bài toán thiết thực xuất phát từ thực tiễn tại Thành phố Hồ Chí Minh, từ đó có thể ứng dụng rộng rãi trong cả nước, hướng đến khu vực và quốc tế.
+Thể lệ tham gia
+
+Đối tượng:
+
+Các cá nhân, tập thể là người Việt Nam, người Việt Nam định cư ở nước ngoài, người nước ngoài đều có thể đăng ký tham gia dự thi.
+
+Thí sinh đăng ký cá nhân hoặc theo đội (mỗi đội dự thi không quá 5 thành viên).
+
+Gồm 2 bảng dự thi:
+
+Bảng A:  Sinh viên, thanh niên có quan tâm đến lĩnh vực công nghệ thông tin, trí tuệ nhân tạo
+
+Bảng B:  Học sinh các trường trung học phổ thông yêu thích công nghệ thông tin và muốn tìm hiểu về trí tuệ nhân tạo
+
+Hình thức đăng ký:
+
+Người tham gia đăng ký thông tin tham dự thông qua cổng thông tin điện tử https://aichallenge.hochiminhcity.gov.vn/
+
+Thời gian:
+
+Thời gian phát động hội thi: dự kiến trong khoảng ngày 15/5 - 20/5/2026.
+Thời gian tổ chức tổng kết trao giải: dự kiến 10/2026 (theo tình hình thực tế, Ban tổ chức sẽ có thay đổi và thông báo sau)
+* Thời gian, tiến độ dự kiến triển khai các vòng thi:
+Thời gian đăng ký tham dự: từ ngày phát động cuộc thi đến ngày 15/6/2026.
+Thời gian công bố nội dung, yêu cầu của vòng sơ tuyển hội thi: dự kiến 25/6/2026.
+Thời gian tổ chức tập huấn cho thí sinh tham gia hội thi (02 tháng): dự kiến tháng 6, 7/2026.
+Thời gian diễn ra vòng sơ tuyển: dự kiến tháng 8/2026.
+Thời gian công bố kết quả vòng sơ tuyển: dự kiến 30/8/2026.
+Thời gian diễn ra vòng chung kết: từ 12/9/2026 đến ngày 26/9/2026.
+Nội dung 
+
+Thí sinh dự thi phát triển giải pháp Trợ lý ảo thông minh hỗ trợ phân tích và truy xuất thông tin chuyên sâu trong dữ liệu lớn multimedia (hình ảnh, âm thanh, văn bản).
+
+-    Cuộc thi được tổ chức theo hình thức cuộc thi khoa học, tương tự các cuộc thi (challenge) thường được tổ chức trên thế giới nhằm tìm kiếm các giải pháp hiệu quả cho các vấn đề mới đang được quan tâm nhằm phục vụ cuộc sống.
+
+-    Bài toán trong Hội thi năm 2026 là Trợ lý ảo thông minh hỗ trợ phân tích và truy xuất thông tin chuyên sâu trong dữ liệu lớn multimedia, thể thức tương tự cuộc thi quốc tế Lifelog Search Challenge (LSC) và Video Browser Showdown (VBS).
+
+-    Theo xu hướng của cộng đồng nghiên cứu trên thế giới, Hội thi AI Challenge 2026 sẽ hướng đến 02 hình thức thi:
+
+Hình thức truyền thống: người dùng sẽ sử dụng công cụ Trợ lý ảo thông minh của nhóm mình để xử lý truy vấn thông tin từ kho dữ liệu multimedia;
+Hình thức tự động: Hội thi sẽ thử nghiệm đưa thêm hình thức thi tự động giữa các Trợ lý ảo thông minh của các nhóm.
+-    Hội thi khuyến khích thí sinh phát triển và tích hợp các giải pháp phục vụ xử lý dữ liệu lớn, xử lý dữ liệu đặc thù tại Việt Nam (ngôn ngữ, âm thanh, hình ảnh), sử dụng Large Vision Language Model, AI tạo sinh và tương tác thông minh giữa các module/hệ thống…
+
+-    Đối với thí sinh bảng B (học sinh THPT) được phép sử dụng công cụ có sẵn do Ban tổ chức cung cấp để thực hiện các yêu cầu của cuộc thi đưa ra.
+
+-    Sau khi đăng ký tham dự Cuộc thi, thí sinh được tập huấn kiến thức về các nội dung theo chủ đề cuộc thi.
